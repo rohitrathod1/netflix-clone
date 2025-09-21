@@ -1,42 +1,27 @@
 # Netflix Clone
 
-A **fully responsive Netflix clone** built with **HTML, CSS, and JavaScript**, designed to replicate the look and feel of Netflix's web interface.  
-This project demonstrates front-end web development skills, including responsive design, interactive UI components, and media content display.
+A fully responsive Netflix clone built with **HTML**, **CSS**, and **JavaScript**. This project replicates the core features of Netflix, providing an immersive user experience.
 
 ---
 
-## 🚀 Project Features
+## 🚀 Features
 
-- **Responsive Design**: Optimized for desktops, tablets, and mobile devices.  
-- **Homepage Layout**: Showcases featured movies and trending series.  
-- **Navigation Bar**: Smooth navigation to different sections.  
-- **Interactive Video Playback**: Play trailers and sample videos.  
-- **Dynamic UI Elements**: Hover effects, sliders, and content animations.
+- **Homepage**: Displays featured movies and series.
+- **Navigation Bar**: Easy access to various sections.
+- **Video Playback**: Watch trailers and video content.
+- **Responsive Design**: Optimized for both desktop and mobile views.
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **HTML5**: Semantic structure of pages.  
-- **CSS3**: Styling, layout, flexbox, and grid.  
-- **JavaScript**: Dynamic interactions and DOM manipulation.
+- **HTML**: Structure of the web pages.
+- **CSS**: Styling and layout.
+- **JavaScript**: Interactivity and dynamic content.
 
 ---
 
-## 📸 Screenshots
+## 🌐 Live Demo
 
-![Homepage](imgs/homepage.png)  
-*Homepage displaying featured content.*
-
-![Video Player](imgs/video-player.png)  
-*Interactive video playback interface.*
-
----
-
-## 💻 Installation & Usage
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/rohitrathod1/netflix-clone.git
-cd netflix-clone
+Experience the live version of the Netflix Clone here:  
+👉 [https://netflix-clones.onrender.com](https://netflix-clones.onrender.com)
